@@ -1,26 +1,30 @@
 {
-  "date": "2026-12-03",
-  "korean_date": "2026년 12월 03일",
-  "weekday": "Thursday",
+  "date": "2026-12-05",
+  "korean_date": "2026년 12월 05일",
+  "weekday": "Saturday",
   "location": "월곶포구",
   "source": "badatime.com",
-  "last_updated": "2026-12-02T21:49:36.327494+09:00",
+  "last_updated": "2026-12-04T01:59:07.648563+09:00",
   "high_tides": [
     {
-      "time": "12:08",
-      "height": 656
+      "time": "01:41",
+      "height": 677
+    },
+    {
+      "time": "14:24",
+      "height": 732
     }
   ],
   "low_tides": [
     {
-      "time": "05:55",
-      "height": 218
+      "time": "08:02",
+      "height": 165
     },
     {
-      "time": "18:18",
-      "height": 243
+      "time": "20:41",
+      "height": 215
     }
   ],
-  "sunrise": "07:30",
+  "sunrise": "07:32",
   "sunset": "17:15"
 }
